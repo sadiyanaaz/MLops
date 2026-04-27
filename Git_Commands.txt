@@ -29,6 +29,11 @@ Unit tests"
 
 git remote add origin https://github.com/sadiyanaaz/ML_Project.git
 
+# If already had origin, first remove it:
+git remote remove origin
+# Check if it is removed
+git remote -v
+
 # Step 5: Push to GitHub
 git push -u origin main
 
